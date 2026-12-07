@@ -1,3 +1,8 @@
+```diff
+- Mercedes has since deprecated the BYOCAR API option.
+```
+
+
 = BRING-YOUR-OWN-CAR (BYOCAR) Sample App
 :experimental:
 :idprefix:
